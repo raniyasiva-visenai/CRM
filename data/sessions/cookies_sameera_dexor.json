@@ -1,0 +1,32 @@
+[
+  {
+    "name": "CookieConsentPolicy",
+    "value": "0:1",
+    "domain": "dexor.my.salesforce-sites.com",
+    "path": "/",
+    "expires": 1807019743.552238,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "LSKey-c$CookieConsentPolicy",
+    "value": "0:1",
+    "domain": "dexor.my.salesforce-sites.com",
+    "path": "/",
+    "expires": 1807019743.55232,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "BrowserId",
+    "value": "SnrOazHAEfGUv-0cmQu-JA",
+    "domain": "dexor.my.salesforce-sites.com",
+    "path": "/",
+    "expires": 1807019743.552393,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  }
+]
